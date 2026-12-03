@@ -1,10 +1,17 @@
 # App Proxy Launcher
 
+App Proxy Launcher is a portable Windows and macOS tool for starting selected apps with an existing HTTP proxy when your proxy client only offers domain or IP routing rules.
+
 [简体中文](README.md) · **English**
 
-**No launcher installation or configuration is required for Antigravity in its default location.** On Windows, double-click `Launch App Proxy.cmd`. On macOS, extract the archive and double-click `Launch App Proxy.command`. When the system HTTP proxy is off, choose to launch directly or exit. One choice covers all selected apps.
+If Antigravity is installed in its default location, double-click to start. Apps and background components must support the proxy settings supplied at launch.
 
-Double-click to launch an app with the current Windows or macOS HTTP proxy. The default configuration starts Antigravity. To try a menu with Antigravity, Google Chrome and Microsoft Edge, back up any custom `apps.conf`, then copy `apps.conf.example` over `apps.conf`.
+| Item | Default behavior |
+| --- | --- |
+| Windows entry point | Double-click `Launch App Proxy.cmd` |
+| macOS entry point | Extract `Mac-launcher.tar.gz` and double-click `Launch App Proxy.command` |
+| App configuration | `apps.conf` contains Antigravity. Back up custom settings before replacing it with `apps.conf.example` to try Chrome and Edge |
+| System HTTP proxy off | A dialog offers direct launch or exit. One choice covers all selected apps |
 
 ## Getting started
 
@@ -45,5 +52,3 @@ mode = electron
 ## Verification
 
 PowerShell and Bash syntax have been checked. Testing on a Mac and verifying an end-to-end Antigravity model reply with TUN disabled are still pending.
-
-

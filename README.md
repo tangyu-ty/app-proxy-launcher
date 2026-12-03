@@ -1,10 +1,17 @@
 # 应用代理启动器
 
+这是一个适用于 Windows 和 macOS 的免安装启动器，用于在代理客户端只支持域名或 IP 分流时，让指定应用通过现有 HTTP 代理联网。
+
 **简体中文** · [English](README_en.md)
 
-**无需安装启动器，默认配置开箱即用。** Windows 双击 `Launch App Proxy.cmd`；macOS 解压后双击 `Launch App Proxy.command`。默认路径下已安装的 Antigravity 无需额外配置。系统 HTTP 代理关闭时会弹窗，可选择直连启动或退出。多选时只询问一次。
+Antigravity 装在默认位置时，双击即可使用。启动器为此次启动的应用提供代理参数，应用及其后台组件需要支持相应设置。
 
-双击启动指定应用，自动读取 Windows 或 macOS 当前的 HTTP 系统代理。默认只启动 Antigravity。将同目录的 `apps.conf.example` 复制为 `apps.conf`（已有自定义配置时先备份），即可试用含 Chrome 和 Edge 的三应用菜单。代理客户端负责按域名和 IP 分流。
+| 项目 | 默认行为 |
+| --- | --- |
+| Windows 入口 | 双击 `Launch App Proxy.cmd` |
+| macOS 入口 | 解压 `Mac-launcher.tar.gz`，双击 `Launch App Proxy.command` |
+| 应用配置 | `apps.conf` 默认只含 Antigravity。备份自定义配置后，可用 `apps.conf.example` 替换它，试用 Chrome 和 Edge |
+| 系统 HTTP 代理关闭 | 弹窗选择直连启动或退出，一次选择适用于本次所选应用 |
 
 ## 开始使用
 
@@ -45,5 +52,3 @@ mode = electron
 ## 验证范围
 
 已检查 PowerShell 与 Bash 语法。macOS 尚未进行真机测试，Antigravity 的免 TUN 模型回复仍待端到端验证。
-
-
