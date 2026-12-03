@@ -1,0 +1,15 @@
+# 每个软件单独一段。复制整段即可添加软件。
+[Antigravity]
+windows = %LOCALAPPDATA%\Programs\antigravity\Antigravity.exe
+macos = /Applications/Antigravity.app
+mode = electron
+
+[Google Chrome]
+windows = %ProgramFiles%\Google\Chrome\Application\chrome.exe
+macos = /Applications/Google Chrome.app
+mode = electron
+
+[Microsoft Edge]
+windows = %ProgramFiles(x86)%\Microsoft\Edge\Application\msedge.exe
+macos = /Applications/Microsoft Edge.app
+mode = electron
